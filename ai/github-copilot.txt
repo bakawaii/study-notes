@@ -2,3 +2,4 @@
 AI
 ◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢
 We're going to do this task toether once. Watch how I do it and every correction i make, because at the end I want you to turn this session into a skill with Skill Creator.
+https://github.com/cursor/plugins/tree/main/pstack/skills
